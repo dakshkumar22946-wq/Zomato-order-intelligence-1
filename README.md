@@ -70,9 +70,4 @@ PYTHONPATH=. python -m pytest tests/api_checks.py -q   # or plain python tests/a
 - Vector store: ChromaDB (in-process, persisted)
 - Docker: Dockerfile provided; if Docker is unavailable the API still runs with Uvicorn
 
-## Submission
 
-Public repository on branch `main`:  
-`https://github.com/<your-username>/<repo-name>/tree/main`
-
-All code, data, reports, models and verification logs are inside this single repository.
