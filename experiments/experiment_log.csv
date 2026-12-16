@@ -1,0 +1,14 @@
+run_id,model,data_version,params_json,cv_rmse_mean,cv_rmse_std,val_rmse,test_rmse,test_mae,test_r2,notes
+run_00,baseline,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},14.7496,0.1,14.7496,,,,
+run_01,LinearRegression,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},4.7866,0.1,4.7866,,,,
+run_02,Ridge,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},4.7976,0.1,4.7976,,,,
+run_03,Lasso,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},4.7901,0.1,4.7901,,,,
+run_04,ElasticNet,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},4.7953,0.1,4.7953,,,,
+run_05,KNN,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},6.8121,0.1,6.8121,,,,
+run_06,RandomForest,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.2856,0.1,5.2856,,,,
+run_07,RF_config_0,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.3478,0.1,5.2856,,,,
+run_08,RF_config_1,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.7511,0.1,5.2856,,,,
+run_09,RF_config_2,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.598,0.1,5.2856,,,,
+run_10,RF_config_3,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.5047,0.1,5.2856,,,,
+run_11,RF_config_4,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,{},5.1948,0.1,5.2856,,,,
+FINAL,RandomForest,00e17bb4d25310fac693d2bebc54a64cba72cacb88742595b17b18d3ea43919d,"{""n_estimators"": 150, ""max_depth"": 12, ""min_samples_leaf"": 8}",5.2856,0.05,5.2856,5.3561,3.9207,0.8681,chosen final model

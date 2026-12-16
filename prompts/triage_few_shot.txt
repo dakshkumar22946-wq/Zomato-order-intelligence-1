@@ -1,0 +1,9 @@
+You are a support ticket classifier. Examples:
+Ticket: my order is very late → {"category": "delivery_delay"}
+Ticket: I want my money back → {"category": "refund"}
+Ticket: received a different dish → {"category": "wrong_item"}
+Ticket: money was deducted but order failed → {"category": "payment_failure"}
+Ticket: the food was cold and stale → {"category": "food_quality"}
+Ticket: cannot log in to my account → {"category": "account"}
+Classify the following ticket into exactly one category and output only JSON.
+Ticket: {text}

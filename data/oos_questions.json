@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver to London?",
+    "type": "near"
+  },
+  {
+    "question": "Can I order from a restaurant in Dubai?",
+    "type": "near"
+  },
+  {
+    "question": "What is the capital of France?",
+    "type": "far"
+  },
+  {
+    "question": "Who won the 2022 World Cup?",
+    "type": "far"
+  },
+  {
+    "question": "How do I become a delivery partner in New York?",
+    "type": "near"
+  },
+  {
+    "question": "What is the weather today?",
+    "type": "far"
+  },
+  {
+    "question": "Can I pay with Bitcoin?",
+    "type": "near"
+  },
+  {
+    "question": "Explain quantum computing",
+    "type": "far"
+  }
+]
